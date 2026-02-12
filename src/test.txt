@@ -1,0 +1,4 @@
+INFO Start
+ERROR One
+INFO Continue
+ERROR Two
